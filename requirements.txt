@@ -1,9 +1,9 @@
-#for the visual window:
-pygame>=2.5
+# HomeRobotLLM – Language-Controlled Home Robot Agent
+# Install with: pip install -r requirements.txt
+#
+# The agent talks to a local Ollama server (model: phi4-mini) using only the
+# Python standard library, so no LLM client package is needed.
+# Setup: install Ollama from https://ollama.com, then run `ollama pull phi4-mini`.
 
-# install whichever model client you go with:
-# google-generativeai
-# groq
-# requests        (for a local ollama model)
-# anthropic
-# openai
+# Visual window for `python run.py --gui`
+pygame>=2.5
